@@ -1,6 +1,6 @@
 ﻿{
   "dependencies": {
-    "com.unity.xr.management": "4.4.0",
-    "com.pico.xr.unity.sdk": "2.5.0"
+    "com.bytedance.pico.xr": "https://github.com/Pico-Developer/PICO-Unity-SDK.git?path=/XR#main",
+    "com.unity.xr.management": "4.4.0"
   }
 }

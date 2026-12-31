@@ -1,7 +1,9 @@
 ﻿{
   "name": "L2UnityClient",
   "rootNamespace": "L2UnityClient",
-  "references": [],
+  "references": [
+    "ByteDance.PICO.XR"
+  ],
   "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
